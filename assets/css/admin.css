@@ -1,0 +1,160 @@
+/* SkimWatch – admin styles. Everything is scoped to .wphub-skimwatch. Same look as the other WpExperts Hub plugins. */
+
+.wphub-skimwatch {
+	--wphub-skimwatch-accent: var(--wp-admin-theme-color, #2271b1);
+	--wphub-skimwatch-text: #1d2327;
+	--wphub-skimwatch-muted: #646970;
+	--wphub-skimwatch-line: #dcdcde;
+	--wphub-skimwatch-soft: #f6f7f7;
+	color: var(--wphub-skimwatch-text);
+	max-width: 1200px;
+}
+.wphub-skimwatch *:focus-visible { outline: 2px solid var(--wphub-skimwatch-accent); outline-offset: 2px; border-radius: 3px; }
+.wphub-skimwatch h1 { font-size: 23px; font-weight: 600; margin-bottom: 2px; }
+.wphub-skimwatch-sub { margin: 0; color: var(--wphub-skimwatch-muted); font-size: 13px; }
+
+/* Tabs: pills, the active one filled. */
+.wphub-skimwatch .nav-tab-wrapper { border-bottom: 0; display: flex; gap: 4px; flex-wrap: wrap; margin: 14px 0 16px; padding: 0; }
+.wphub-skimwatch .nav-tab {
+	float: none; margin: 0; padding: 8px 16px; border: 1px solid transparent; border-radius: 999px; background: transparent;
+	color: #50575e; font-weight: 500; font-size: 13px; line-height: 1.4;
+}
+.wphub-skimwatch .nav-tab:hover { background: #eef0f2; color: var(--wphub-skimwatch-text); }
+.wphub-skimwatch .nav-tab-active,
+.wphub-skimwatch .nav-tab-active:hover { background: var(--wphub-skimwatch-accent); color: #fff; border-color: var(--wphub-skimwatch-accent); }
+.wphub-skimwatch-count {
+	display: inline-block; min-width: 18px; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: #d63638; color: #fff;
+	font-size: 11px; line-height: 18px; text-align: center; box-sizing: border-box;
+}
+
+/* Cards. */
+.wphub-skimwatch-card {
+	background: #fff; border: 1px solid var(--wphub-skimwatch-line); border-radius: 6px; box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+	padding: 16px 20px; margin: 0 0 16px; box-sizing: border-box;
+}
+.wphub-skimwatch-card h2 { font-size: 15px; font-weight: 600; margin: 0 0 8px; }
+.wphub-skimwatch-card h3 { font-size: 13px; font-weight: 600; margin: 18px 0 8px; }
+.wphub-skimwatch-card > p:last-child { margin-bottom: 0; }
+.wphub-skimwatch-muted { background: var(--wphub-skimwatch-soft); box-shadow: none; }
+.wphub-skimwatch-tablecard { padding: 0; overflow-x: auto; }
+.wphub-skimwatch-tablecard .wphub-skimwatch-table { border: 0; }
+.wphub-skimwatch-empty { color: var(--wphub-skimwatch-muted); }
+.wphub-skimwatch-meta { display: block; color: var(--wphub-skimwatch-muted); font-size: 12px; margin-top: 2px; }
+p.wphub-skimwatch-meta { display: block; }
+
+/* Tiles. */
+.wphub-skimwatch-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0 0 16px; }
+.wphub-skimwatch-tile {
+	display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: #fff; border: 1px solid var(--wphub-skimwatch-line);
+	border-left-width: 4px; border-radius: 6px; text-decoration: none; color: var(--wphub-skimwatch-text);
+}
+.wphub-skimwatch-tile:hover { border-color: #c3c4c7; color: var(--wphub-skimwatch-text); }
+.wphub-skimwatch-tile.is-good { border-left-color: #00a32a; }
+.wphub-skimwatch-tile.is-info { border-left-color: var(--wphub-skimwatch-accent); }
+.wphub-skimwatch-tile.is-warn { border-left-color: #dba617; }
+.wphub-skimwatch-tile.is-bad { border-left-color: #d63638; }
+.wphub-skimwatch-tile-label { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--wphub-skimwatch-muted); }
+.wphub-skimwatch-tile-value { font-size: 20px; font-weight: 600; line-height: 1.3; }
+.wphub-skimwatch-tile-hint { font-size: 12px; color: var(--wphub-skimwatch-muted); }
+
+/* Pills. */
+.wphub-skimwatch-pill {
+	display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; line-height: 18px; white-space: nowrap;
+	background: #f0f0f1; color: #50575e; border: 1px solid transparent;
+}
+.wphub-skimwatch-pill.is-approved, .wphub-skimwatch-pill.is-info { background: #edfaef; color: #0a5226; }
+.wphub-skimwatch-pill.is-review, .wphub-skimwatch-pill.is-warning { background: #fcf9e8; color: #6d4c00; }
+.wphub-skimwatch-pill.is-rejected, .wphub-skimwatch-pill.is-critical { background: #fcf0f1; color: #8a2424; }
+.wphub-skimwatch-pill.is-notice { background: #f0f6fc; color: #0a4b78; }
+.wphub-skimwatch-pill.is-removed { background: #f0f0f1; color: #646970; }
+.wphub-skimwatch-pill.is-info { background: #f0f6fc; color: #0a4b78; }
+
+/* Tables. */
+.wphub-skimwatch-table td, .wphub-skimwatch-table th { vertical-align: top; }
+.wphub-skimwatch-table thead th, .wphub-skimwatch-table thead td { font-weight: 600; }
+.wphub-skimwatch-scriptcell { max-width: 520px; }
+.wphub-skimwatch-scriptname { font-weight: 500; overflow-wrap: anywhere; }
+/* Links inherit core's overflow-wrap: break-word, which a table ignores when it sizes columns: a long URL-like summary
+   (=HYPERLINK("https://…")) made the changes table 424px wide on a 390px phone. */
+.wphub-skimwatch-scriptcell a { overflow-wrap: anywhere; }
+.wphub-skimwatch-table tr.is-resolved td { opacity: .65; }
+.wphub-skimwatch-nowrap { white-space: nowrap; }
+.wphub-skimwatch-narrow { display: none; }
+.wphub-skimwatch-spaced { margin-top: 12px; }
+.wphub-skimwatch-path { overflow-wrap: anywhere; }
+/* Row labels; not the checkbox cell, which is a th scope="row" as well (this rule made that column 160px wide). */
+.wphub-skimwatch-table tbody th[scope="row"]:not(.check-column) { font-weight: 600; width: 160px; }
+.wphub-skimwatch-table .check-column { width: 2.2em; }
+
+/* Filters and views. */
+.wphub-skimwatch-views { float: none; margin: 0 0 10px; }
+.wphub-skimwatch-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; }
+.wphub-skimwatch-filters input[type="search"] { min-width: 220px; }
+.wphub-skimwatch-filters select { max-width: 100%; min-width: 0; } /* A select is as wide as its longest option: a long plugin name would push the page sideways. */
+.wphub-skimwatch-check { display: inline-flex; align-items: center; gap: 4px; }
+
+/* Decision bar. */
+.wphub-skimwatch-decide {
+	display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; padding: 12px 14px; background: #fff;
+	border: 1px solid var(--wphub-skimwatch-line); border-radius: 6px;
+}
+.wphub-skimwatch-decide label { font-weight: 600; }
+.wphub-skimwatch-decide input[type="text"] { flex: 1 1 280px; min-width: 200px; }
+.wphub-skimwatch-card .wphub-skimwatch-decide { border: 0; padding: 0; margin: 0; }
+.wphub-skimwatch-hint { color: #b32d2e; font-weight: 600; margin: -4px 0 12px; }
+.wphub-skimwatch-reasonform label { display: block; font-weight: 600; margin: 10px 0 4px; }
+.wphub-skimwatch-reasonform textarea { width: 100%; max-width: 760px; box-sizing: border-box; }
+.wphub-skimwatch-split { margin: 8px 0 4px 18px; list-style: disc; }
+.wphub-skimwatch-first { border-left: 4px solid var(--wphub-skimwatch-accent); }
+.wphub-skimwatch-inline { display: inline-flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.wphub-skimwatch-list { list-style: disc; margin-left: 18px; }
+
+/* One script. */
+.wphub-skimwatch-scripthead { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.wphub-skimwatch-scripthead h2 { margin: 0; word-break: break-all; }
+.wphub-skimwatch-facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 14px 0; }
+.wphub-skimwatch-facts dt { font-weight: 600; color: #50575e; }
+.wphub-skimwatch-facts dd { margin: 0; word-break: break-word; }
+.wphub-skimwatch-code {
+	background: var(--wphub-skimwatch-soft); border: 1px solid var(--wphub-skimwatch-line); border-radius: 6px; padding: 10px 12px;
+	white-space: pre-wrap; word-break: break-all; max-height: 260px; overflow: auto; font-size: 12px; line-height: 1.5; margin: 0;
+}
+.wphub-skimwatch-headername { font-weight: 600; margin: 14px 0 6px; }
+.wphub-skimwatch-copywrap { display: flex; gap: 8px; align-items: flex-start; }
+.wphub-skimwatch-copywrap .wphub-skimwatch-code { flex: 1; }
+
+/* Settings. */
+.wphub-skimwatch-field { margin: 0 0 16px; }
+.wphub-skimwatch-field > label, .wphub-skimwatch-field > legend { display: block; font-weight: 600; margin: 0 0 6px; padding: 0; }
+.wphub-skimwatch-field textarea { width: 100%; max-width: 520px; box-sizing: border-box; }
+.wphub-skimwatch-field select { max-width: 100%; }
+.wphub-skimwatch-field .description { margin: 4px 0 0; }
+.wphub-skimwatch-field > .wphub-skimwatch-radio, .wphub-skimwatch-field > .wphub-skimwatch-checkline,
+.wphub-skimwatch-radio, .wphub-skimwatch-checkline { display: block; margin: 0 0 8px; font-weight: 400; }
+.wphub-skimwatch-radio span { display: block; margin: 2px 0 0 24px; color: var(--wphub-skimwatch-muted); }
+.wphub-skimwatch-field .description + .wphub-skimwatch-radio { margin-top: 10px; }
+.wphub-skimwatch-numberfield { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.wphub-skimwatch-numberfield > label { font-weight: 400; margin: 0; }
+.wphub-skimwatch-numberfield input { order: -1; }
+.wphub-skimwatch-save { position: sticky; bottom: 0; padding: 12px 0; background: #f0f0f1; margin: 0; }
+
+/* Pages. */
+.wphub-skimwatch-pages { margin: 8px 0 16px; }
+.wphub-skimwatch-pages .page-numbers { display: inline-block; min-width: 28px; padding: 4px 8px; margin-right: 2px; border-radius: 4px; text-align: center; text-decoration: none; }
+.wphub-skimwatch-pages .page-numbers.current { background: var(--wphub-skimwatch-accent); color: #fff; }
+
+@media (max-width: 782px) {
+	.wphub-skimwatch-facts { grid-template-columns: 1fr; gap: 2px; }
+	.wphub-skimwatch-facts dd { margin-bottom: 8px; }
+	.wphub-skimwatch-copywrap { flex-direction: column; }
+	.wphub-skimwatch-filters input[type="search"] { min-width: 0; flex: 1 1 100%; }
+	.wphub-skimwatch-table td, .wphub-skimwatch-table th { font-size: 13px; }
+	.wphub-skimwatch-table .wphub-skimwatch-wide { display: none; }
+	.wphub-skimwatch-table { width: 100%; }
+	.wphub-skimwatch-scriptcell { overflow-wrap: anywhere; width: 100%; }
+	.wphub-skimwatch-table .wphub-skimwatch-narrow { display: block; }
+	.wphub-skimwatch-table .check-column { width: 2.4em; padding-left: 4px; padding-right: 0; }
+	.wphub-skimwatch-scriptcell { max-width: none; }
+	.wphub-skimwatch-table .wphub-skimwatch-meta { overflow-wrap: anywhere; }
+	.wphub-skimwatch-decide input[type="text"] { flex-basis: 100%; }
+}

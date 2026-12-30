@@ -1,0 +1,1730 @@
+# Copyright (C) 2026 WpExperts Hub
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SkimWatch for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/skimwatch-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-30T02:22:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: skimwatch-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: skimwatch-for-woocommerce.php
+msgid "SkimWatch for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: skimwatch-for-woocommerce.php
+msgid "https://wpexpertshub.com/plugins/skimwatch-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: skimwatch-for-woocommerce.php
+msgid "Lists every script on your WooCommerce checkout, shows which plugin or setting added it, and emails you when one appears or changes."
+msgstr ""
+
+#. Author of the plugin
+#: skimwatch-for-woocommerce.php
+msgid "WpExperts Hub"
+msgstr ""
+
+#. Author URI of the plugin
+#: skimwatch-for-woocommerce.php
+msgid "https://wpexpertshub.com/"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:51
+#: includes/class-wphub-skimwatch-admin.php:56
+#: includes/class-wphub-skimwatch-admin.php:143
+#: includes/class-wphub-skimwatch-admin.php:1331
+#: includes/class-wphub-skimwatch-alerts.php:301
+msgid "SkimWatch"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:74
+msgid "Copied"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:75
+msgid "Write why (at least 3 characters): it is kept as evidence."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:76
+msgid "Select at least one script first."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:88
+msgid "Open"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:110
+msgid "Overview"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:111
+#: includes/class-wphub-skimwatch-admin.php:268
+msgid "Scripts"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:112
+#: includes/class-wphub-skimwatch-admin.php:1553
+msgid "Changes"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:113
+#: includes/class-wphub-skimwatch-admin.php:1031
+msgid "Policy"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:114
+msgid "Evidence"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:115
+msgid "Settings"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:135
+msgid "You are not allowed to open this screen."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:144
+msgid "Every script on your payment pages, who added it, and an email when one is new or changed."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:146
+msgid "SkimWatch sections"
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:208
+#, php-format
+msgid "%d script approved."
+msgid_plural "%d scripts approved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:210
+#, php-format
+msgid "%d script rejected."
+msgid_plural "%d scripts rejected."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:212
+#, php-format
+msgid "%d script moved back to review."
+msgid_plural "%d scripts moved back to review."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:214
+#, php-format
+msgid "First review saved: %d script approved. From now on you get an email about every new or changed script."
+msgid_plural "First review saved: %d scripts approved. From now on you get an email about every new or changed script."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:215
+msgid "Check finished. The result is below."
+msgstr ""
+
+#. translators: %d: number of changes
+#: includes/class-wphub-skimwatch-admin.php:217
+#, php-format
+msgid "%d change marked as seen."
+msgid_plural "%d changes marked as seen."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:218
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:221
+msgid "Nothing was changed: write why (at least 3 characters). The reason is kept as evidence."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:222
+msgid "Nothing was changed: no script was selected."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:223
+msgid "A check is already running. Try again in a few minutes."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:224
+msgid "The check failed. The reason is below."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:261
+#: includes/class-wphub-skimwatch-admin.php:1032
+msgid "Payment pages"
+msgstr ""
+
+#. translators: %d: number of approved scripts
+#: includes/class-wphub-skimwatch-admin.php:270
+#, php-format
+msgid "%d approved"
+msgstr ""
+
+#. translators: %d: number of scripts to review
+#: includes/class-wphub-skimwatch-admin.php:273
+#, php-format
+msgid "%d needs your review"
+msgid_plural "%d need your review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:274
+msgid "Nothing waits for you"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:274
+msgid "Not recorded yet"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:280
+#: includes/class-wphub-skimwatch-admin.php:282
+msgid "Last check"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:282
+msgid "Not run yet"
+msgstr ""
+
+#. translators: %s: how often, such as Weekly or Daily
+#: includes/class-wphub-skimwatch-admin.php:282
+#, php-format
+msgid "Runs on a schedule (%s). You can run it now on Evidence."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:285
+msgid "Browser reports, 24 h"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:288
+msgid "Scripts a browser saw that are not on the list"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:289
+msgid "No browser reported an unlisted script"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:297
+msgid "Waiting for the first visit"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:298
+msgid "SkimWatch lists the scripts when your checkout is loaded with something in the cart. Run the check to do that now (it uses a test cart, places no order and removes the cart afterwards)."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:319
+msgid "Changes that need a look"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:322
+msgid "All open changes"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:324
+msgid "Nothing waits. New and changed scripts show up here and are emailed to you."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:329
+msgid "What your customers see"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:330
+msgid "Nothing. The policy is an invisible header of the page, and the lists, emails and this screen are for shop managers only. In report-only mode no script is ever blocked."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:350
+msgid "First review"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:351
+msgid "SkimWatch has listed the scripts that are on your payment pages now. Approve them once: from then on you get an email about every script that is new or changed, and the list is your record of who approved what and why."
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:354
+#, php-format
+msgid "%d script can be approved together"
+msgid_plural "%d scripts can be approved together"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:354
+msgid "files and data printed through WordPress by an installed plugin or theme."
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:356
+#, php-format
+msgid "%d script needs a look on its own"
+msgid_plural "%d scripts need a look on their own"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:356
+msgid "printed outside WordPress's script functions, from another site, stored in a setting or by an unknown source."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:362
+#: includes/class-wphub-skimwatch-admin.php:563
+msgid "Reason (kept as evidence)"
+msgstr ""
+
+#. translators: 1: user name, 2: date
+#: includes/class-wphub-skimwatch-admin.php:364
+#, php-format
+msgid "Scripts on the checkout when SkimWatch was installed, from installed plugins and the theme; reviewed by %1$s on %2$s."
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:367
+#, php-format
+msgid "Approve %d script"
+msgid_plural "Approve %d scripts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:368
+msgid "See the list first"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:372
+msgid "Look at these one by one"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:373
+msgid "Open each one to see who printed it and the start of its code. Approve only what you recognise."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:414
+msgid "Policy off"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:415
+#: includes/class-wphub-skimwatch-admin.php:923
+msgid "Report only"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:434
+msgid "Browsers report unlisted scripts; nothing is blocked"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:435
+msgid "Scripts are listed, browsers send no reports"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:452
+msgid "Run the check now"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:492
+msgid "All"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:493
+#: includes/class-wphub-skimwatch-admin.php:1409
+msgid "Needs review"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:494
+#: includes/class-wphub-skimwatch-admin.php:1410
+#: includes/class-wphub-skimwatch-admin.php:1517
+msgid "Approved"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:495
+#: includes/class-wphub-skimwatch-admin.php:1411
+#: includes/class-wphub-skimwatch-admin.php:1518
+msgid "Rejected"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:517
+#: includes/class-wphub-skimwatch-admin.php:854
+msgid "Page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:518
+msgid "All pages"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:523
+#: includes/class-wphub-skimwatch-admin.php:586
+#: includes/class-wphub-skimwatch-admin.php:661
+msgid "Added by"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:524
+msgid "Added by: anyone"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:529
+msgid "Search scripts"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:530
+msgid "Address, handle or plugin"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:531
+msgid "Include removed"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:532
+msgid "Filter"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:536
+msgid "No scripts match."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:564
+msgid "For example: Stripe payment form, needed to take card payments"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:565
+msgid "Approve"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:565
+msgid "Approve selected"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:566
+msgid "Reject"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:566
+msgid "Reject selected"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:568
+#: includes/class-wphub-skimwatch-admin.php:1519
+msgid "Back to review"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:583
+#: includes/class-wphub-skimwatch-admin.php:851
+msgid "Select all"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:585
+msgid "Script"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:587
+#: includes/class-wphub-skimwatch-admin.php:713
+#: includes/class-wphub-skimwatch-admin.php:1044
+#: includes/class-wphub-skimwatch-admin.php:1395
+msgid "Pages"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:588
+msgid "Status"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:589
+msgid "Last seen"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:604
+#: includes/class-wphub-skimwatch-admin.php:1467
+#: includes/class-wphub-skimwatch-alerts.php:344
+#: includes/class-wphub-skimwatch-store.php:445
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:648
+msgid "All scripts"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:650
+msgid "This script is not in the list (it may have been deleted by the retention setting)."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:660
+msgid "Kind"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:662
+msgid "How sure"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:671
+msgid "Stored in"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:677
+#: includes/class-wphub-skimwatch-admin.php:702
+msgid "Printed by"
+msgstr ""
+
+#. translators: 1: function name, 2: hook name, 3: priority
+#: includes/class-wphub-skimwatch-admin.php:679
+#: includes/class-wphub-skimwatch-admin.php:685
+#, php-format
+msgid "%1$s on %2$s (priority %3$s)"
+msgstr ""
+
+#. translators: 1: function name, 2: hook name, 3: priority
+#: includes/class-wphub-skimwatch-admin.php:685
+msgid "Enqueued by"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:688
+msgid "In the page head, before WordPress's head hook (usually the theme's header template)."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:689
+msgid "Just before the end of the page head, after WordPress's head hook."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:690
+msgid "In the page body outside every traced hook: a theme template, a widget or a block."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:691
+msgid "At the end of the page, after WordPress's footer hook."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:694
+msgid "Printed"
+msgstr ""
+
+#. translators: %s: list of output filter functions
+#: includes/class-wphub-skimwatch-admin.php:704
+#, php-format
+msgid "Outside every WordPress hook. These output filters edited the finished page: %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:708
+msgid "Address"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:711
+msgid "WordPress handle"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:714
+msgid "Checked by"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:717
+msgid "Original"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:717
+msgid "identical to the file WordPress.org publishes for this version"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:717
+msgid "NOT the file WordPress.org publishes for this version"
+msgstr ""
+
+#. translators: 1: first seen, 2: last seen, 3: number of times
+#: includes/class-wphub-skimwatch-admin.php:721
+msgid "Seen"
+msgstr ""
+
+#. translators: 1: first seen, 2: last seen, 3: number of times
+#: includes/class-wphub-skimwatch-admin.php:721
+#, php-format
+msgid "first %1$s, last %2$s, %3$s time"
+msgid_plural "first %1$s, last %2$s, %3$s times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:723
+msgid "Seen by"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:723
+msgid "the page as the server built it, and shoppers' browsers"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:723
+msgid "shoppers' browsers only (added after the page arrived)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:726
+#: includes/class-wphub-skimwatch-admin.php:1406
+msgid "Removed"
+msgstr ""
+
+#. translators: 1: reason, 2: user, 3: date
+#: includes/class-wphub-skimwatch-admin.php:731
+msgid "Decision"
+msgstr ""
+
+#. translators: 1: reason, 2: user, 3: date
+#: includes/class-wphub-skimwatch-admin.php:731
+#, php-format
+msgid "\"%1$s\" — %2$s, %3$s"
+msgstr ""
+
+#. translators: 1: reason, 2: user, 3: date
+#: includes/class-wphub-skimwatch-admin.php:731
+#: includes/class-wphub-skimwatch-admin.php:1416
+msgid "automatic"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:739
+msgid "Other sites named in the code:"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:742
+msgid "Start of the code"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:745
+msgid "Fingerprint:"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:754
+msgid "Your decision"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:756
+msgid "Approve this only if you know why it is on your payment page. If you do not recognise it, reject it and find where it comes from (the \"Added by\" and \"Stored in\" lines above): a script you did not add can copy card details."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:764
+msgid "History"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:765
+#: includes/class-wphub-skimwatch-admin.php:855
+#: includes/class-wphub-skimwatch-admin.php:964
+msgid "When"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:765
+msgid "What"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:765
+msgid "Who"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:765
+msgid "Reason"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:809
+msgid "Needs a look"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:810
+msgid "Everything"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:818
+msgid "Browser reports"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:823
+msgid "A browser that loads a payment page reports each script that is not on the policy. Reports carry no customer data; repeats are counted on one line. Many reports of one address you do not know is a reason to look at that page."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:826
+msgid "Nothing here."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:836
+msgid "Mark selected as seen"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:853
+msgid "Change"
+msgstr ""
+
+#. translators: %s: number of times
+#: includes/class-wphub-skimwatch-admin.php:874
+#, php-format
+msgid "%s time"
+msgid_plural "%s times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:900
+msgid "The policy your payment pages send"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:901
+msgid "A Content Security Policy is a header of the page that tells the browser which scripts may run. Every script WordPress prints gets a one-time code (nonce) the policy names; a script injected any other way has no code. In report-only mode the browser runs everything and reports the scripts without a code to your site."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:907
+msgid "Copy"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:910
+msgid "The policy is off: no header is sent. Scripts are still listed."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:920
+msgid "Modes"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:922
+#: includes/class-wphub-skimwatch-settings.php:115
+msgid "Off"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:922
+msgid "No header. Scripts are still listed and changes are still emailed."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:923
+msgid "Nothing is blocked. Browsers report scripts the policy does not name, which also shows scripts added while the page runs (for example by a tag manager)."
+msgstr ""
+
+#. translators: %s: setting name
+#: includes/class-wphub-skimwatch-admin.php:929
+msgid "Current mode on payment pages:"
+msgstr ""
+
+#. translators: %s: setting name
+#: includes/class-wphub-skimwatch-admin.php:929
+msgid "Change it in Settings"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:953
+msgid "Scheduled check"
+msgstr ""
+
+#. translators: %s: how often, such as Weekly or Daily
+#: includes/class-wphub-skimwatch-admin.php:955
+#, php-format
+msgid "On a schedule (%s, Settings → Checks and recording) SkimWatch loads your checkout with a test cart, compares every script and the security headers with the list, and records the result. It places no order and removes the test cart afterwards."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-wphub-skimwatch-admin.php:960
+#, php-format
+msgid "Next scheduled check: %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:964
+msgid "Result"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:964
+msgid "Started by"
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:973
+#, php-format
+msgid "%d script"
+msgid_plural "%d scripts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:996
+msgid "Script register"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:997
+msgid "Every script on your payment pages with who added it, its status, who approved it, when and why. Keep a copy with your records or give it to your payment provider or assessor."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1001
+msgid "Include removed scripts"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1002
+msgid "Download (CSV)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1004
+msgid "This is evidence for the payment-page script requirements of PCI DSS 4.0 (6.4.3 and 11.6.1). It does not make a shop compliant on its own; your payment provider or assessor decides what they need."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1033
+msgid "Checkout, pay for order, add payment method and the extra checkout addresses below."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1038
+msgid "Cart, product and order-received pages"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1039
+msgid "List the scripts only"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1039
+msgid "List the scripts and send a report-only policy"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1040
+msgid "These pages take no card details."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1045
+msgid "Extra checkout addresses"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1047
+msgid "Pages where customers pay that WooCommerce does not know as its checkout, for example a one-page checkout. One path per line, starting with \"/\"; * matches anything."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1048
+msgid "Also list the scripts of"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1049
+msgid "The cart page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1050
+msgid "The order-received page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1051
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1055
+msgid "Email alerts"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1056
+msgid "Send to"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1058
+msgid "Separate several addresses with commas. Empty: the site's admin email address."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1059
+msgid "Email me when"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1060
+msgid "A new script appears on a payment page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1061
+msgid "A script changes"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1062
+msgid "A script is no longer there"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1063
+msgid "The scheduled check fails"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1064
+msgid "The security headers of a payment page change"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1066
+msgid "Changes found together are sent in one email. Until the first review is done, scripts are not emailed one by one: you get one \"review your scripts\" email instead."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1067
+msgid "At most this many emails an hour"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1071
+msgid "Checks and recording"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1072
+#: includes/class-wphub-skimwatch-admin.php:1537
+msgid "Check"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1077
+msgid "Product the check puts in its test cart (ID; 0 = pick one automatically)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1078
+msgid "Record the first page views of each day, up to (0 = off)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1079
+msgid "Then record this share of page views (%)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1080
+msgid "Page views recorded in full after a change"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1081
+msgid "On a shop with fewer page views a day than the first number, every view of the watched pages is recorded: some skimmers show themselves to few visitors only. After a plugin, theme or script change views are recorded in full too. A recorded page view takes a few milliseconds longer."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1085
+msgid "Script files"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1086
+msgid "The content of every script file of this site that a watched page loads is fingerprinted when the page is recorded, at every check and once a day. You are told when a file was edited without an update."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1087
+msgid "Compare the files of WordPress and of plugins from WordPress.org with their originals"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1088
+msgid "Off until you tick it. Your site then asks WordPress.org in the background for the checksums of the installed version: only the plugin's name and version (or the WordPress version and language) are sent. An update that brings the original files then needs no approval, and a file that is not the original is reported."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1092
+msgid "Data"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1093
+msgid "Keep changes and check results for (months)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1094
+msgid "Keep browser reports for (days)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1095
+msgid "Keep the script list and history when the plugin is deleted"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1105
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1146
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:1312
+#, php-format
+msgid "SkimWatch has listed %d script on your payment pages. Review the list once so it can email you about every new or changed script."
+msgid_plural "SkimWatch has listed %d scripts on your payment pages. Review the list once so it can email you about every new or changed script."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-admin.php:1313
+msgid "Start the first review"
+msgstr ""
+
+#. translators: %d: number of scripts
+#: includes/class-wphub-skimwatch-admin.php:1334
+#, php-format
+msgid "%d to review"
+msgid_plural "%d to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: page kind
+#: includes/class-wphub-skimwatch-admin.php:1348
+#, php-format
+msgid "Scripts of this kind of page: %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1429
+msgid "Script file"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1430
+msgid "Inline script"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1431
+msgid "Module"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1432
+#: includes/class-wphub-skimwatch-approvals.php:101
+msgid "Import map"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1433
+msgid "Event handler"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1434
+msgid "javascript: link"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1435
+msgid "Frame from another site"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1436
+msgid "Form that sends to another site"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1437
+msgid "Card field"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1441
+msgid "loaded by another script while the page ran"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1443
+msgid "printed through WordPress"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1443
+msgid "printed outside WordPress's script functions"
+msgstr ""
+
+#. translators: %s: kind, e.g. "Card field"
+#: includes/class-wphub-skimwatch-admin.php:1447
+#, php-format
+msgid "%s, found by a shopper's browser"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1463
+msgid "Certain"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1464
+msgid "Likely"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1465
+msgid "Guess"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1493
+msgid "the code"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1494
+msgid "the version in the address"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1495
+msgid "the content of the file"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1496
+msgid "how it is printed"
+msgstr ""
+
+#. translators: 1: what changed, 2: earlier status, e.g. "Approved"
+#: includes/class-wphub-skimwatch-admin.php:1504
+#, php-format
+msgid "%1$s (before: %2$s)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1515
+msgid "First seen"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1516
+msgid "Changed"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1520
+msgid "No longer on the page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1521
+msgid "Back on the page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1522
+msgid "Not the original file"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1523
+msgid "Source found"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1536
+msgid "Important"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1538
+msgid "Note"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1539
+msgid "Info"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1552
+msgid "Passed"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1554
+msgid "Failed"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1555
+msgid "Running"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1568
+msgid "Schedule"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1569
+msgid "You"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-admin.php:1570
+msgid "WP-CLI"
+msgstr ""
+
+#. translators: %s: time span such as "5 minutes"
+#: includes/class-wphub-skimwatch-admin.php:1602
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:195
+msgid "review the scripts on your checkout"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:197
+msgid "a new script on your checkout"
+msgstr ""
+
+#. translators: %d: number of scripts (2 or more)
+#: includes/class-wphub-skimwatch-alerts.php:199
+#, php-format
+msgid "%d new script on your checkout"
+msgid_plural "%d new scripts on your checkout"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-alerts.php:200
+msgid "a removed script is back on your checkout"
+msgstr ""
+
+#. translators: %d: number of scripts (2 or more)
+#: includes/class-wphub-skimwatch-alerts.php:202
+#, php-format
+msgid "%d removed script is back on your checkout"
+msgid_plural "%d removed scripts are back on your checkout"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-alerts.php:203
+msgid "a script on your checkout changed"
+msgstr ""
+
+#. translators: %d: number of scripts (2 or more)
+#: includes/class-wphub-skimwatch-alerts.php:205
+#, php-format
+msgid "%d script on your checkout changed"
+msgid_plural "%d scripts on your checkout changed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-alerts.php:206
+msgid "a script file is not the original"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:207
+msgid "a script is no longer on your checkout"
+msgstr ""
+
+#. translators: %d: number of scripts (2 or more)
+#: includes/class-wphub-skimwatch-alerts.php:209
+#, php-format
+msgid "%d script is no longer on your checkout"
+msgid_plural "%d scripts are no longer on your checkout"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-alerts.php:210
+msgid "the scheduled check failed"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:211
+msgid "the security headers of your checkout changed"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:212
+msgid "protection settings were lowered"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:213
+msgid "it could not read a payment page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:215
+msgid "a change on your checkout"
+msgstr ""
+
+#. translators: 1: site name, 2: what happened
+#: includes/class-wphub-skimwatch-alerts.php:236
+#, php-format
+msgid "[%1$s] SkimWatch: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: number of changes
+#: includes/class-wphub-skimwatch-alerts.php:239
+#, php-format
+msgid "[%1$s] SkimWatch: %2$d changes on your checkout"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:260
+msgid "Review"
+msgstr ""
+
+#. translators: %d: number of more scripts
+#: includes/class-wphub-skimwatch-alerts.php:266
+#, php-format
+msgid "…and %d more"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:270
+msgid "See the check"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:274
+msgid "Before:"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:274
+msgid "Now:"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:292
+msgid "SkimWatch has listed every script on your payment pages. Approve the ones you recognise once: from then on you get an email like this one whenever a script is added or changed."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:294
+msgid "SkimWatch found changes on your payment pages that need your attention. A script you did not add yourself can copy card details: check each one below."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:296
+msgid "SkimWatch found changes on your payment pages."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:298
+msgid "Review the scripts"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:298
+msgid "Open SkimWatch"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:305
+#: includes/class-wphub-skimwatch-alerts.php:308
+msgid "You get this email because your address is in WooCommerce → SkimWatch → Settings. The links need you to be signed in."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:327
+msgid "The file on your site is not the one WordPress.org publishes for this version. If nobody edited it on purpose, install the plugin (or WordPress) again and find out who changed it."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:329
+msgid "The content of the file changed, but its plugin or theme was not updated. If you or your developer edited it, approve it. If not, treat it as a break-in: put the original file back and change your passwords."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:331
+msgid "A shopper's browser found a field that asks for card details and is not on your list. If you did not add a payment method, open your checkout and look for a second payment form. (Now and then a browser extension of a shopper adds such a field.)"
+msgstr ""
+
+#. translators: %s: plugin, theme or setting
+#: includes/class-wphub-skimwatch-alerts.php:346
+#, php-format
+msgid "Added by: %s"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-wphub-skimwatch-alerts.php:350
+#, php-format
+msgid "printed by %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-alerts.php:391
+msgid "code outside the settings screen"
+msgstr ""
+
+#. translators: %s: user name
+#: includes/class-wphub-skimwatch-alerts.php:397
+#, php-format
+msgid "The checkout policy was weakened by %s"
+msgstr ""
+
+#. translators: 1: user name, 2: setting names
+#: includes/class-wphub-skimwatch-alerts.php:399
+#, php-format
+msgid "SkimWatch settings changed by %1$s: %2$s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:61
+msgid "Automatic: a WordPress file served from this site."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:63
+msgid "Automatic: a script WordPress prints itself, unchanged."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:65
+msgid "Automatic: a WooCommerce file served from this site."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:67
+msgid "Automatic: approved before; the file is now identical to the original WordPress.org publishes for this version."
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/class-wphub-skimwatch-approvals.php:76
+#, php-format
+msgid "Automatic: %s."
+msgstr ""
+
+#. translators: %s: element and attribute, e.g. "button#place_order onclick"
+#: includes/class-wphub-skimwatch-approvals.php:96
+#, php-format
+msgid "Event handler %s"
+msgstr ""
+
+#. translators: %s: element and attribute
+#: includes/class-wphub-skimwatch-approvals.php:99
+#, php-format
+msgid "javascript: link (%s)"
+msgstr ""
+
+#. translators: %s: name of the field in the page's code
+#: includes/class-wphub-skimwatch-approvals.php:104
+#, php-format
+msgid "Card field %s"
+msgstr ""
+
+#. translators: %s: element id
+#: includes/class-wphub-skimwatch-approvals.php:108
+#, php-format
+msgid "Inline script #%s"
+msgstr ""
+
+#. translators: %s: start of the code
+#: includes/class-wphub-skimwatch-approvals.php:111
+#, php-format
+msgid "Inline script: %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:145
+msgid "Sent back for review."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:160
+msgid "Write a short reason. It is kept as evidence of who approved the script and why."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:207
+msgid "system"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:209
+msgid "approved"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:210
+msgid "rejected"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:211
+msgid "sent back for review"
+msgstr ""
+
+#. translators: 1: user name, 2: approved / rejected, 3: number of scripts
+#: includes/class-wphub-skimwatch-approvals.php:217
+#, php-format
+msgid "%1$s %2$s %3$d script"
+msgid_plural "%1$s %2$s %3$d scripts"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name and version, 2: file
+#: includes/class-wphub-skimwatch-approvals.php:352
+#, php-format
+msgid "A script file is not the original of %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: number of files, 2: plugin name and version
+#: includes/class-wphub-skimwatch-approvals.php:354
+#, php-format
+msgid "%1$d script files are not the originals of %2$s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-approvals.php:431
+msgid "First review done: new and changed scripts are now reported by email."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-attribution.php:72
+msgid "Unknown: a card field in the shopper's browser"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-attribution.php:194
+msgid "Unknown: printed through WordPress without a script handle"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-attribution.php:194
+msgid "Unknown: printed in the page layout (a theme template, widget or block)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-attribution.php:194
+msgid "Unknown: printed outside WordPress's script functions"
+msgstr ""
+
+#. translators: %s: file or folder name
+#: includes/class-wphub-skimwatch-attribution.php:262
+#: includes/class-wphub-skimwatch-attribution.php:316
+#, php-format
+msgid "Must-use plugin %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-attribution.php:274
+msgid "Uploads folder (a file uploaded to the site)"
+msgstr ""
+
+#. translators: %s: folder name
+#: includes/class-wphub-skimwatch-attribution.php:282
+#, php-format
+msgid "wp-content/%s"
+msgstr ""
+
+#. translators: %s: theme name
+#: includes/class-wphub-skimwatch-attribution.php:381
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#. translators: 1: option name, 2: who owns it
+#: includes/class-wphub-skimwatch-attribution.php:593
+#, php-format
+msgid "Setting “%1$s” (%2$s)"
+msgstr ""
+
+#. translators: 1: option name, 2: who owns it
+#: includes/class-wphub-skimwatch-attribution.php:593
+#, php-format
+msgid "Setting “%s”"
+msgstr ""
+
+#. translators: 1: content type, 2: title, 3: id
+#: includes/class-wphub-skimwatch-attribution.php:610
+#, php-format
+msgid "%1$s “%2$s” (#%3$d)"
+msgstr ""
+
+#. translators: 1: meta key, 2: post title, 3: post id
+#: includes/class-wphub-skimwatch-attribution.php:624
+#, php-format
+msgid "Field “%1$s” of “%2$s” (#%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: row id
+#: includes/class-wphub-skimwatch-attribution.php:643
+#, php-format
+msgid "%1$s snippet #%2$d"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-wphub-skimwatch-attribution.php:694
+#, php-format
+msgid "probably %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-checks.php:152
+msgid "A check is already running."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-wphub-skimwatch-checks.php:164
+#, php-format
+msgid "The check stopped with an error: %s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-checks.php:202
+msgid "Check failed: no product could be put in the cart (choose one in Settings → Checks and recording)."
+msgstr ""
+
+#. translators: %s: error
+#: includes/class-wphub-skimwatch-checks.php:213
+#, php-format
+msgid "Check failed: this site could not be reached from itself (%s). Loopback requests may be blocked by the host or a security plugin."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-wphub-skimwatch-checks.php:229
+#, php-format
+msgid "Check failed: “%s” could not be added to a cart. Choose another product in Settings → Checks and recording."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-wphub-skimwatch-checks.php:269
+#, php-format
+msgid "The page answered with HTTP %d."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-checks.php:279
+msgid "SkimWatch did not see this page being built: it was probably served from a page cache, or the page is not recognised as a checkout page. Exclude it from caching."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-checks.php:289
+msgid "Another plugin also adds nonces to scripts on this page; two policies with different nonces can block each other."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-checks.php:299
+msgid "The policy header of this page does not carry this page view's nonce: the header was changed or removed on the way (proxy, cache or another plugin)."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-wphub-skimwatch-checks.php:320
+#, php-format
+msgid "(HTTP %d)"
+msgstr ""
+
+#. translators: %s: page names
+#: includes/class-wphub-skimwatch-checks.php:327
+#, php-format
+msgid "Check failed for: %s."
+msgstr ""
+
+#. translators: %d: number of changes
+#: includes/class-wphub-skimwatch-checks.php:331
+#, php-format
+msgid "Check done: %d change found."
+msgid_plural "Check done: %d changes found."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-checks.php:334
+msgid "Check passed: no new, changed or removed scripts, headers unchanged."
+msgstr ""
+
+#. translators: 1: page, 2: header names
+#: includes/class-wphub-skimwatch-checks.php:501
+#, php-format
+msgid "Security headers changed on %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: number, 2: page
+#: includes/class-wphub-skimwatch-checks.php:553
+#, php-format
+msgid "%1$d script no longer on %2$s"
+msgid_plural "%1$d scripts no longer on %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wphub-skimwatch-evidence.php:89
+msgid "Nonce (printed by WordPress)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-evidence.php:90
+msgid "Code fingerprint"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-evidence.php:91
+msgid "File on another site (cannot be pinned)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-evidence.php:92
+msgid "File on this site"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-evidence.php:93
+msgid "File on this site, SHA-384 of its content"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-evidence.php:94
+msgid "Found by shoppers' browsers"
+msgstr ""
+
+#. translators: 1: part of the plugin, 2: error message
+#: includes/class-wphub-skimwatch-inventory.php:1084
+#, php-format
+msgid "SkimWatch could not read a payment page (%1$s): %2$s. The page was served unchanged."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:29
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:30
+msgid "Pay for order"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:31
+msgid "Add payment method"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:32
+msgid "Extra checkout URL"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:33
+msgid "Cart"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:34
+msgid "Product page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:35
+msgid "Order received"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-pages.php:50
+msgid "Another page"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-privacy.php:29
+msgid "SkimWatch for WooCommerce stores no personal data of shoppers."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-privacy.php:30
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-privacy.php:31
+msgid "To protect your payment details, our checkout pages tell your browser which scripts may run. When your browser blocks or would block a script, it may send a short report to our site: which kind of page it was, the website the script belongs to and the kind of rule. These reports contain no name, email address, IP address or payment details, are counted together with similar reports and are deleted after 90 days."
+msgstr ""
+
+#: includes/class-wphub-skimwatch-recorder.php:583
+msgid "an unknown source"
+msgstr ""
+
+#. translators: 1: number of files, 2: page name, 3: plugin or theme, 4: first file
+#: includes/class-wphub-skimwatch-recorder.php:589
+#, php-format
+msgid "A script file on %2$s was edited without an update (%3$s): %4$s"
+msgstr ""
+
+#. translators: 1: number of files, 2: page name, 3: plugin or theme, 4: first file
+#: includes/class-wphub-skimwatch-recorder.php:589
+#, php-format
+msgid "%1$d script files on %2$s were edited without an update (%3$s)"
+msgstr ""
+
+#. translators: 1: number of fields, 2: page name, 3: not used, 4: first field
+#: includes/class-wphub-skimwatch-recorder.php:593
+#, php-format
+msgid "New card field on %2$s: %4$s"
+msgstr ""
+
+#. translators: 1: number of fields, 2: page name, 3: not used, 4: first field
+#: includes/class-wphub-skimwatch-recorder.php:593
+#, php-format
+msgid "%1$d new card fields on %2$s"
+msgstr ""
+
+#. translators: 1: number of frames, 2: page name, 3: site, 4: first frame
+#: includes/class-wphub-skimwatch-recorder.php:597
+#, php-format
+msgid "New frame from another site on %2$s: %4$s"
+msgstr ""
+
+#. translators: 1: number of frames, 2: page name, 3: site, 4: first frame
+#: includes/class-wphub-skimwatch-recorder.php:597
+#, php-format
+msgid "%1$d new frames on %2$s from %3$s"
+msgstr ""
+
+#. translators: 1: number of scripts, 2: page name, 3: source, 4: first script
+#: includes/class-wphub-skimwatch-recorder.php:601
+#, php-format
+msgid "New script on %2$s from %3$s: %4$s"
+msgstr ""
+
+#. translators: 1: number of scripts, 2: page name, 3: source, 4: first script
+#: includes/class-wphub-skimwatch-recorder.php:601
+#, php-format
+msgid "%1$d new scripts on %2$s from %3$s"
+msgstr ""
+
+#. translators: 1: number of scripts, 2: page name, 3: source, 4: first script
+#: includes/class-wphub-skimwatch-recorder.php:605
+#, php-format
+msgid "A removed script is back on %2$s (%3$s): %4$s"
+msgstr ""
+
+#. translators: 1: number of scripts, 2: page name, 3: source, 4: first script
+#: includes/class-wphub-skimwatch-recorder.php:605
+#, php-format
+msgid "%1$d removed scripts are back on %2$s (%3$s)"
+msgstr ""
+
+#. translators: 1: number of scripts, 2: page name, 3: source, 4: first script
+#: includes/class-wphub-skimwatch-recorder.php:609
+#, php-format
+msgid "Script changed on %2$s (%3$s): %4$s"
+msgstr ""
+
+#. translators: 1: number of scripts, 2: page name, 3: source, 4: first script
+#: includes/class-wphub-skimwatch-recorder.php:609
+#, php-format
+msgid "%1$d scripts changed on %2$s (%3$s)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-recorder.php:636
+msgid "SkimWatch has listed the scripts on your checkout. Review them once so it can tell you about every new or changed script from now on."
+msgstr ""
+
+#. translators: %s: page
+#: includes/class-wphub-skimwatch-reports.php:259
+#, php-format
+msgid "Inline event handler (such as onclick) on %s"
+msgstr ""
+
+#. translators: %s: page
+#: includes/class-wphub-skimwatch-reports.php:262
+#, php-format
+msgid "Inline script without the nonce on %s"
+msgstr ""
+
+#. translators: %s: page
+#: includes/class-wphub-skimwatch-reports.php:265
+#, php-format
+msgid "Code built from text (eval) on %s"
+msgstr ""
+
+#. translators: 1: what was blocked, 2: directive, 3: page
+#: includes/class-wphub-skimwatch-reports.php:268
+#, php-format
+msgid "%1$s (%2$s) on %3$s"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-settings.php:116
+msgid "Report only (learning)"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-settings.php:133
+msgid "Weekly"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-settings.php:134
+msgid "Daily"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-settings.php:135
+msgid "Twice a day"
+msgstr ""
+
+#: includes/class-wphub-skimwatch-settings.php:136
+msgid "Every hour"
+msgstr ""
+
+#: includes/class-wphub-skimwatch.php:66
+msgid "SkimWatch for WooCommerce needs WooCommerce to be active. It does nothing until WooCommerce is activated."
+msgstr ""
